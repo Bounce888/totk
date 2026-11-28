@@ -4285,29 +4285,31 @@ _route:
     - _Shrine::Siwakama:
        notes: Wait for Molduga to explode before entering; you only need to wait for this Molduga; it's for a quest
     - _Korok::GC50::Start
-    - _Korok::GC50::End
     - _Korok::GC51
+    - _Korok::GC50::End
+    - _Chest::PhantomGreaves:
+       notes: clip down at the southern edge of the sandpit, shoot frog immediately after dismount
     - _Cave::AncientAltarRuins04
     - _Bubbulfrog::AncientAltarRuins
-    - _Chest::PhantomGreaves
-    - ABC-Clip across
-    - _Cave::AncientAltarRuins02
-    - _Cave::AncientAltarRuins09
-    - _Cave::AncientAltarRuins03
-    - _Cave::AncientAltarRuins05
-    - _Cave::AncientAltarRuins01
-    - _Cave::AncientAltarRuins11
-    - _Cave::AncientAltarRuins08
-    - _Cave::AncientAltarRuins07
-    - _Cave::AncientAltarRuins10
+    - _Cave::AncientAltarRuins08:
+       notes: ghost clip north
     - _Cave::AncientAltarRuins00
+    - _Cave::AncientAltarRuins10
+    - _Cave::AncientAltarRuins07
+    - _Cave::AncientAltarRuins11
+    - _Cave::AncientAltarRuins01
+    - _Cave::AncientAltarRuins05
+    - _Cave::AncientAltarRuins03
+    - _Cave::AncientAltarRuins09
+    - _Cave::AncientAltarRuins02
     - _Cave::AncientAltarRuins06
-    - Ascend out
-    - _Cave::SouthGerudo00
-    - _Bubbulfrog::SouthGerudoCave
-    - _Addison::A16:
-       notes: Use 2 Hover Stones
-    - Ascend out
+    - Clip down and rocket across  to cave
+    - _Cave::SouthGerudo00:
+       notes: Hit the sand pile from underneath to discover the cave entrance
+    - _Bubbulfrog::SouthGerudoCave:
+       notes: resync
+    - ascend out
+    - _Addison::A16
     - _Enemy::Molduga::SG02
     - _Item<Korok Starting Block>:
        coord: [-3422.28, 189.83, -3119.48]
@@ -4315,18 +4317,21 @@ _route:
     - _Addison::A08
     - _Korok::GC35::Start
     - _Korok::GC35::End
+    - Clip down at korok friends, rocket over to cave entrance
     - _Cave::AncientPrisonRuins00:
-       notes: clip down close to the center of the sandpit, dismount OOB after discovery
+       notes: discover from underneath
     - _Bubbulfrog::AncientPrisonRuins
-    - _Shrine::Chichim:
-       notes: double clip down
+    - clip down and rocket to shrine
+    - _Shrine::Chichim
+    - clip across
     - _Cave::QuicksandLake00:
-       notes: double clip down
+       notes: clip in bounds for this entrance
     - _Bubbulfrog::QuicksandLakeCave
+    - out of bounds slide to riju:
+       notes: do a midair (wait till paraglider streams, pump twice, drop on first frame). you have to climb to riju out of bounds on a ledge under her (you cannot climb jump up).
     - _Npc<Riju>:
        coord: [-3782.48, 137.99, -2639.96]
        comment: Riju of Gerudo Town
-       notes: clip down immediately, slide OOB into cutscene trigger
     - _Cave::GerudoSanctuary00:
        movements:
        - to: [-3763.27, 14.39, -2698.52]
@@ -4388,10 +4393,10 @@ _route:
     - _Item<Korok Starting Block>:
        coord: [-3621.37, 344.82, -403.03]
     - _Korok::GH07
+    - _Korok::GH14
     - _Item<Korok Starting Block>:
        coord: [-3721.92, 746.8, -803.17]
     - _Korok::GH16
-    - _Korok::GH14
     - _Korok::GH15
     - _Cave::Mystathi'sShelf00
     - _Bubbulfrog::Mystathi'sShelfCave
@@ -4427,12 +4432,12 @@ _route:
     - _Korok::GH30
     - _Korok::GH36
     - _Korok::GH39
-    - Equip the Yiga Set
     - Clip down
     - _Bubbulfrog::TaafeiHillCave
     - _Enemy::Talus::GG04:
        comment: Right
-    - Go Back into cave and clip down to Suariwak Shrine
+    - clip down to Suariwak Shrine:
+       notes: Clip at Luminous Stone
     - _Shrine::Suariwak
     - _Npc<Yiga Blademaster>:
        comment: The Yiga Clan Exam
