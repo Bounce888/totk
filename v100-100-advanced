@@ -4303,10 +4303,10 @@ _route:
     - _Cave::AncientAltarRuins00
     - _Cave::AncientAltarRuins06
     - Ascend out
-    - _Addison::A16:
-       notes: Use 2 Hover Stones
     - _Cave::SouthGerudo00
     - _Bubbulfrog::SouthGerudoCave
+    - _Addison::A16:
+       notes: Use 2 Hover Stones
     - Ascend out
     - _Enemy::Molduga::SG02
     - _Item<Korok Starting Block>:
@@ -4507,9 +4507,9 @@ _route:
     - _Item<West Mirror>:
         coord: [-4595.64, 136.60, -3278.52]
     - _Korok::GC45::End
-    - _Bubbulfrog::GerudoGreatSkeleton:
-       notes: clip down immediately
-    - _Korok::GC49
+    - _Korok::GC49:
+       notes: clip down
+    - _Bubbulfrog::GerudoGreatSkeleton
     - _Npc<Loone>:
        coord: [-4873.42, 47.82, -3770.62]
        comment: Gerudo's Colossal Fossil
@@ -4527,89 +4527,90 @@ _route:
     - _Temple::Lightning
     - _Item<Heart Container>
   
-  - Return to Gerudo Town:
+  - 8th orb:
     - _Warp::Npc<Riju>:
        coord: [-3887.35, 157.48, -2968]
        comment: Riju of Gerudo Town
-    - _Npc<Riju>:
-       coord: [-3887.35, 157.48, -2968]
-       comment: Talk
-       line-color: plum
-    - _Npc<Isha>:
-       coord: [-3828.5, 149.5, -2885]
-       comment: The Missing Owner and Pride of the Gerudo
-       notes: Gerudo Scim/Shield, 4 Diamonds, 10 Flint
-    - _Shop::JewelryShop:
-       comment: Buy 6 Earrings
-    - _Item<ToD Morning>:
-       coord: [-3833.625,150,-2880.125]
-    - _Npc<Dalia>:
-       coord: [-3815, 400, -2873]
-       comment: Dalia's Game  
-    - _Tablet<Stelae 1>:
-       comment: In the Voe and You classroom, line two parts up
-    - _Tablet<Stelae 2>:
-       comment: Towards the cave, blocked by sand, use a cart guster
-    - Unequip shirt to warp into the jail
-    - _Tablet<Stelae 3>:
-       comment: Inside the jail
-    - Equip shirt and exit the jail
-    - _Npc<Rotana>:
-       comment: Turn in the 4 stelae pictures
-    - .link([Perform 7 Orbs Skip] https://youtu.be/rMs2s8i_8ls)
-    - _Cave::GerudoSanctuary01
-    - Deposit the Large Orb into the slot
-    - Clip across to mural trigger
-    - _Item<Mural>:
-       coord: [-3779.26, 115.32, -2537.09]
-       comment: Read the Mural
-    - Clip across
-    - _Bubbulfrog::GerudoSanctuary
-    - Clip across:
-       notes: ABC overload clip into bubbulfrog room
-    - _Bubbulfrog::ValleyofSilentStatues
-    - Recall a stick and overload clip to 8th room:
-       notes: do not read the tablet
-    - place a hover stone and a steering stick where the 8th ball is (talles part of the room and clip):
-       notes: Pre-select ascend
-    - _Npc<Rotana>:
-       coord: [-3810, 137.87, -2971]
-       comment: The Mysterious Eighth
-       ntoes: if you are fast enough, she will be on the bottom room. if she isnt there, ascend up. she will be where she was originally.
-    - Ascend out
-    - _Npc<Riju>:
-       coord: [-3887.35, 157.48, -2968]
-       comment: Complete Treasure of the Gerudo Desert
+       notes: speak to Riju
+       line-color: yellow
     - _Korok::GC42::Start
     - _Korok::GC42::End
-    - _Shrine::Karahatag:
-       comment: (STICK)
-    - _Location::SouthernOasisTrainingArea:
-       hide-icon-on-map: true
+    - _Shrine::Karahatag
     - _Npc<Sudrey>:
        coord: [-3643, 121.79, -3631.5]
        comment: Gerudo Fabric
-    - _Cave::CentralGerudo00
-    - _Bubbulfrog::CentralGerudoCave
-    - Ascend out
-    - _Shop::SandSealRentalShop02:
+    - _Cave::CentralGerudo00:
+       notes: clip down close to the center of the sandpit
+    - _Bubbulfrog::CentralGerudoCave:
+       notes: clip down
+    - _Item<Eighth Orb>:
+       coord: [-3799.27, 132.38, -2968.92]
+       notes: clip down immediately, ghost clip north, ABC the orb
+    - _Tablet<Stelae 3>:
+       comment: in cave room
+       notes: ascend out
+    - _Tablet<Stelae 4>:
+       comment: in love room
+    - _Npc<Rotana>:
+       comment: The Heroines' Secret
+    - _Npc<Riju>:
+       coord: [-3887.35, 157.48, -2968]
+       comment: Treasure of the Gerudo Desert
+       notes: ascend out
+    - .link([Perform 7 Orbs Skip] https://youtu.be/rMs2s8i_8ls)
+    - _Korok::GC15:
+       notes: curved slide starting south to get out the orb, drop it above the slot
+    - _Npc<Anche>:
+       coord: [-3752, 139.5, -2277.5]
+       comment: The Iceless Icehouse
+    - _Cave::GerudoSanctuary01:
+       notes: deposit the orb into the slot
+    - _Korok::GC20
+    - _Item<Mural>:
+       coord: [-3779.26, 115.32, -2537.09]
+       notes: clip down before, shoot frog, trigger from OOB
+    - _Bubbulfrog::GerudoSanctuary:
+       notes: ghost clip west
+    - _Bubbulfrog::ValleyofSilentStatues:
+       notes: double clip down
+    - _Npc<Dalia>:
+       coord: [-3815, 400, -2873]
+       comment: Dalia's Game
+       notes: clip down immediately, recall Dalia's Orb from out of bounds to trigger dialogue
+       
+  - Return to Gerudo Town:  
+    - _Npc<Dalia>:
+       coord: [-3876, 139, -2957]
+       comment: Dalia's Game
+       line-color: cyan
+    - _Npc<Rotana>:
+       comment: The Mysterious Eighth
+       notes: speak before finding plushie
+    - _Korok::GC31
+    - _Korok::GC30
+    - _Npc<Cara>:
+       coord: [-3828.5, 149.5, -2885]
+       comment: The Missing Owner
+    - _Npc<Isha>:
+       coord: [-3828.5, 149.5, -2885]
+       comment: Pride of the Gerudo
+    - _Shop::JewelryShop
+    - _Shop::SandSealRentalShop01:
        coord: [-3770, 150, -2925.5]
-       comment: Rent a Sleigh Seal (50 Rupees)
     - _Npc<Pokki>:
        coord: [-3760, 149.5, -2944.5]
        comment: To the Ruins
-       notes: Escort to East Gerudo Ruins with Sand Seal
-    - _Korok::GC34::Trail
-    - _Location::EastGerudoRuins:
-       hide-icon-on-map: true
+    - _Korok::GC34::Trail 
     - _Npc<Pokki>:
        coord: [-2792, 135, -2881.25]
        comment: To the Ruins
-    - _Bubbulfrog::EastGerudoRuinsCave
-    - Ascend out
-    - _Cave::EastGerudoRuins00
+    - _Bubbulfrog::EastGerudoRuinsCave:
+       notes: clip down immediately
+    - _Cave::EastGerudoRuins00:
+       notes: double clip down
     - _Item<Korok Starting Block>:
        coord: [-2731.97, 140.68, -2820.41]
+       notes: ascend out
     - _Korok::GC28
     - _Cave::GerudoCanyonMine01 
     - _Item<Secret Base Frog Statue>:
