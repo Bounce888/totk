@@ -258,6 +258,8 @@ _route:
     - _Shrine::Utojis:
        comment: Blessing
     - Ascend out
+    - _Enemy::Hinox::GF04:
+       notes: Pick up the Knight's Claymore from the Hinox
     - Rocket up to Dragonhead Island
     - _Location::DragonheadIsland:
        hide-icon-on-map: true
@@ -4486,10 +4488,6 @@ _route:
     - _Shop<Gerudo Secret Club>:
        coord: [-3789.95, 149.36, -2922.42]
        notes: drop delay clip down
-    - _Item<Korok Starting Block>:
-       coord: [-3859.3, 190.19, -3017.55]
-    - _Korok::GC32
-    - _Shrine::Soryotanog
     - _Npc<Riju>:
        coord: [-3864, 156, -2943]
        comment: Riju of Gerudo Town
@@ -4538,6 +4536,11 @@ _route:
        comment: Riju of Gerudo Town
        notes: speak to Riju
        line-color: yellow
+    - _Item<Korok Starting Block>:
+       coord: [-3859.3, 190.19, -3017.55]
+    - _Korok::GC32:
+       notes: grab 10x arrows
+    - _Shrine::Soryotanog
     - _Korok::GC42::Start
     - _Korok::GC42::End
     - _Shrine::Karahatag
@@ -4562,35 +4565,6 @@ _route:
        coord: [-3887.35, 157.48, -2968]
        comment: Treasure of the Gerudo Desert
        notes: ascend out
-    - .link([Perform 7 Orbs Skip] https://youtu.be/rMs2s8i_8ls)
-    - _Korok::GC15:
-       notes: curved slide starting south to get out the orb, drop it above the slot
-    - _Npc<Anche>:
-       coord: [-3752, 139.5, -2277.5]
-       comment: The Iceless Icehouse
-    - _Cave::GerudoSanctuary01:
-       notes: deposit the orb into the slot
-    - _Korok::GC20
-    - _Item<Mural>:
-       coord: [-3779.26, 115.32, -2537.09]
-       notes: clip down before, shoot frog, trigger from OOB
-    - _Bubbulfrog::GerudoSanctuary:
-       notes: ghost clip west
-    - _Bubbulfrog::ValleyofSilentStatues:
-       notes: double clip down
-    - _Npc<Dalia>:
-       coord: [-3815, 400, -2873]
-       comment: Dalia's Game
-       notes: clip down immediately, recall Dalia's Orb from out of bounds to trigger dialogue
-       
-  - Return to Gerudo Town:  
-    - _Npc<Dalia>:
-       coord: [-3876, 139, -2957]
-       comment: Dalia's Game
-       line-color: cyan
-    - _Npc<Rotana>:
-       comment: The Mysterious Eighth
-       notes: speak before finding plushie
     - _Korok::GC31
     - _Korok::GC30
     - _Npc<Cara>:
@@ -4600,6 +4574,33 @@ _route:
        coord: [-3828.5, 149.5, -2885]
        comment: Pride of the Gerudo
     - _Shop::JewelryShop
+    - .link([Perform 7 Orbs Skip] https://youtu.be/rMs2s8i_8ls)
+    - _Korok::GC15:
+       notes: curved slide starting south to get the orb out, drop it above the slot
+    - _Npc<Anche>:
+       coord: [-3752, 139.5, -2277.5]
+       comment: The Iceless Icehouse
+    - _Cave::GerudoSanctuary01:
+       notes: deposit the orb into the slot
+    - _Korok::GC20
+    - _Item<Mural>:
+       coord: [-3779.26, 115.32, -2537.09]
+       notes: clip down, dismount before cutscene to avoid depth load
+    - _Bubbulfrog::GerudoSanctuary:
+       notes: ghost clip west
+    - _Bubbulfrog::ValleyofSilentStatues:
+       notes: double clip down
+    - _Npc<Dalia>:
+       coord: [-3815, 400, -2873]
+       comment: Dalia's Game
+       notes: clip down immediately, trigger dialog with recall from OOB
+       
+  - Return to Gerudo Town:  
+    - _Npc<Rotana>:
+       coord: [-3829, 136, -2971]
+       comment: The Mysterious Eighth
+       line-color: cyan
+       notes: speak before finding plushie if it's close to the cave, otherwise do it afterwards and ascend out
     - _Shop::SandSealRentalShop01:
        coord: [-3770, 150, -2925.5]
     - _Npc<Pokki>:
@@ -5208,7 +5209,6 @@ _route:
     - Ascend out
     - _Location::ZonaiRuins:
        notes: Is occasionally marked from inside cave; ensure location is marked
-    - _Enemy::Hinox::GF04
     - Rocket across, clip down
     - _Chest::ChargedHeaddress
     - Ascend out, rocket across, clip down
