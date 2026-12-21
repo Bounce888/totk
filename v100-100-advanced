@@ -82,7 +82,7 @@ _route:
     - Energy Cell
     - Wing + ASF to Fuse 
     - _Shrine::In-isa:
-       notes: Pick up Claymore and Fire Fruit; dupe 2 Full-Durability Flame Shields and 15 Bombs; Fuse Rock in Shrine to weapon.
+       notes: Pick up Fire Fruit; dupe 2 Full-Durability Flame Shields and 15 Bombs; Fuse Rock in Shrine to weapon.
     - ASF to Ultrahand 
     - _Shrine::Ukouh 
     - ASF to ToT
@@ -258,6 +258,11 @@ _route:
     - _Shrine::Utojis:
        comment: Blessing
     - Ascend out
+    - _Item<Boulder>:
+        coord: [1171.6, 274.68, -2550.12]
+        notes: Fuse to Zonaite Spear (for boulder koroks)
+    - _Enemy::Hinox::GF04:
+       notes: Pick up Knight's Claymore
     - Rocket up to Dragonhead Island
     - _Location::DragonheadIsland:
        hide-icon-on-map: true
@@ -5209,7 +5214,6 @@ _route:
     - Ascend out
     - _Location::ZonaiRuins:
        notes: Is occasionally marked from inside cave; ensure location is marked
-    - _Enemy::Hinox::GF04
     - Rocket across, clip down
     - _Chest::ChargedHeaddress
     - Ascend out, rocket across, clip down
