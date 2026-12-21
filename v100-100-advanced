@@ -4590,7 +4590,7 @@ _route:
        notes: clip down immediately, recall Dalia's Orb from out of bounds to trigger dialogue
        
   - Return to Gerudo Town:  
-    - _Npc<Dalia>:
+    - _Warp::Npc<Dalia>:
        coord: [-3876, 139, -2957]
        comment: Dalia's Game
        line-color: cyan
