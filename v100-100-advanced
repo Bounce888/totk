@@ -4887,6 +4887,9 @@ _route:
        coord: [-302.86, 195.56, 1123.4]
     - _Korok::LL02
     - _Korok::LL03
+    - _Location::Docs:
+       coord: [-299.18969936778194,150,1098.5]
+       notes: rocket into the cave until you get the location
     - _Addison::A29
     - _Korok::LL01
     - _Location::EastPassage:
