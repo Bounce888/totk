@@ -135,8 +135,6 @@ _route:
        comment: Crisis at Hyrule Castle
     - Wing to Docks, run through the tunnel, bomb the switch, and get the Hylian Shield:
        notes: On the Wing, fuse a Rocket to the Broadsword and damage down to 1-Durability for WST (2 hits after the "Badly Damaged" message)
-    - _Location::Docks:
-       hide-icon-on-map: true
     - _Equipment::Shield<Hylian Shield>:
        coord: [-154, 141.78, 1157.37] 
     - Dupe to 4 Hylian Shields; keep one at Full-Durability
@@ -4887,7 +4885,7 @@ _route:
        coord: [-302.86, 195.56, 1123.4]
     - _Korok::LL02
     - _Korok::LL03
-    - _Location::Docs:
+    - _Location::Docks:
        coord: [-299.18969936778194,150,1098.5]
        notes: rocket into the cave until you get the location
     - _Addison::A29
