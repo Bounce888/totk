@@ -113,21 +113,20 @@ _route:
     - _Chest<Rocket x3>:
        coord: [891.57, 118.09, -541.65]
     - Dupe to 12 Rockets (along with Wings)
-    - PRAF (new shield) to Lookout Landing:
-       notes: .link([Guide] https://docs.google.com/document/d/1c8NV3myURb6TGSVHIMcyaD_mM4dtuu51SuzeVbN99X8/edit?tab=t.fzqomwc1edws#heading=h.65zwxbrkb63f)
+    - Wing Slide to Lookout Landing:
+       notes: Fuse a rocket to your weapon and damage it down with rocket swings on the way there (no jumpslashes)
     - _Place::LookoutLanding:
        hide-icon-on-map: true
     - _Npc<Josha>:
        coord: [-238.97, 132.32, 147.92]
        comment: To the Kingdom of Hyrule
-    - PRAF to shrine; activate but don't enter
     - _Location::HyruleCastleTownRuins:
        hide-icon-on-map: true
     - _Location::CentralSquare:
        hide-icon-on-map: true
-    - _Shrine<Kyononis (activate)>:
-       coord: [-205.15, 123, 451.47]
-    - PRAF (new shield) to Hoz
+    - Fuse a rocket to your shield and Wing Slide to Hoz
+    - Perform floor is lava with Hoz: 
+       notes: make sure to gain a bunch of height with the wing so you can dive a little beforehand (not having a skydive period after wing dismount will cause you to drift with arrow smuggle)
     - _Location::FirstGatehouse:
        hide-icon-on-map: true
     - _Npc<Hoz>:
@@ -136,15 +135,11 @@ _route:
     - Wing to Docks, run through the tunnel, bomb the switch, and get the Hylian Shield:
        notes: On the Wing, fuse a Rocket to the Broadsword and damage down to 1-Durability for WST (2 hits after the "Badly Damaged" message)
     - _Equipment::Shield<Hylian Shield>:
-       coord: [-154, 141.78, 1157.37] 
-    - Dupe to 4 Hylian Shields; keep one at Full-Durability
-    - Break crates for at least 5 arrows    
-    - Fuse a Barrel to the Broadsword
-    - WST Broadsword onto MNF:
-       notes: .link([Guide] https://docs.google.com/document/d/1c8NV3myURb6TGSVHIMcyaD_mM4dtuu51SuzeVbN99X8/edit?tab=t.fzqomwc1edws#heading=h.aaq1xtn3xvvt)
-    - _Warp::Shrine::Kyononis:
-       comment: WARP
-    - PRAF back to LL and receive the Paraglider. Use the Broadsword as the rocket holder; do not swing it or it will break.
+       coord: [-154, 141.78, 1157.37]
+    - _Warp::Npc<Josha>:
+       coord: [-238.97, 132.32, 147.92]
+       notes: Reload Hoz manual save
+    - receive the Paraglider. Make sure to launch out of the tower
     - _Tower::LookoutLanding:
        comment: Launch from the tower
   
@@ -152,6 +147,8 @@ _route:
     - _Warp::Shrine::Gutanbac:
        comment: WARP
        line-color: rgb(220, 255, 220)
+    - WST Broadsword onto MNF:
+       notes: .link([Guide] https://docs.google.com/document/d/1c8NV3myURb6TGSVHIMcyaD_mM4dtuu51SuzeVbN99X8/edit?tab=t.fzqomwc1edws#heading=h.aaq1xtn3xvvt)
     - Perform UPR (.link([guide] https://docs.google.com/document/d/1c8NV3myURb6TGSVHIMcyaD_mM4dtuu51SuzeVbN99X8/edit?tab=t.fzqomwc1edws#heading=h.mnasqj82pzav))
     - _Enemy<Like Like>:
        coord: [758.74, 1657, -1368.11]
@@ -175,36 +172,7 @@ _route:
   - Farosh:
     - _Tear::G03
     - _Well::SouthNabiLake
-    - _Korok::PF11    
-    - _Korok::PF17 
-    - _Korok::PF15::Trail
-    - _Chest<Ancient Blade>:
-       coord: [267, 114.5, -1651.5]
-       comment: Is buried inside ground
-    - _Chest<Cannon>:
-       coord: [238.57, 113.53, -1648.46]
-       comment: Is buried inside the water, use a wing to reach
-    - _Korok::PF13
-    - _Korok::HF53
-    - _Korok::PF19
-    - _Korok::HF59
-    - _Korok::HF61
-    - _Material<Farosh Horn>:
-       coord: [40, 300, -2200]
-       notes: From Farosh
-    - _Korok::HF69
-    - _Enemy<Wizzrobe>:
-       coord: [283.19, 151.91, -2314.28]
-       notes: Pick up Zonaite Sword
-    - _Korok::PF23::Trail
-    - _Chasm::HillsofBaumer
-    - _Korok::PF20
-    - _Well::DeyaVillageRuinsEast
-    - _Material<Fleet Lotus Seeds x4>:
-       coord: [456.27, 115.86, -2007.45]
-    - _Enemy::Talus::GF02
-    - _Enemy::Hinox::GF01:
-       notes: Use bomb arrow on eye and slash twice 
+    - _Korok::PF11
     - _Item<Frost Emitter>:
        coord: [980.43, 115.29, -1833.39]
        comment: Make 3 square ice blocks, move to shrine area
@@ -231,6 +199,37 @@ _route:
     - _Material<Golden Apple + Wood>:
        coord: [900.73, 134.81, -1939.65]
        notes: Chop down tree
+    - _Enemy::Hinox::GF01:
+       notes: Use bomb arrow on eye and slash twice 
+    - _Enemy::Talus::GF02
+    - _Korok::PF17
+    - _Korok::PF15::Trail
+    - _Chest<Ancient Blade>:
+       coord: [267, 114.5, -1651.5]
+       comment: Is buried inside ground
+    - _Chest<Cannon>:
+       coord: [238.57, 113.53, -1648.46]
+       comment: Is buried inside the water, use a wing to reach
+    - _Korok::PF13
+    - _Location::ProximBridge
+    - _Korok::HF48
+    - _Korok::HF53
+    - _Korok::PF19
+    - _Korok::HF59
+    - _Korok::HF61
+    - _Material<Farosh Horn>:
+       coord: [40, 300, -2200]
+       notes: From Farosh
+    - _Korok::HF69
+    - _Enemy<Wizzrobe>:
+       coord: [283.19, 151.91, -2314.28]
+       notes: Pick up Zonaite Sword
+    - _Korok::PF23::Trail
+    - _Chasm::HillsofBaumer
+    - _Korok::PF20
+    - _Well::DeyaVillageRuinsEast
+    - _Material<Fleet Lotus Seeds x4>:
+       coord: [456.27, 115.86, -2007.45]
     - Rocket up to sky
     - _Location::WestNecludaSkyArchipelago:
        hide-icon-on-map: true
@@ -5114,8 +5113,6 @@ _route:
     - _Chasm::ForestofTime
     - _Korok::PF12::Start
     - _Location::EastPostRuins
-    - _Korok::HF48
-    - _Location::ProximBridge
     - _Korok::PF10
     - _Korok::PF14::Start:
        notes: Use blueprint with two Korok Backpackers
